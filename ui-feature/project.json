@@ -1,0 +1,19 @@
+{
+  "name": "ui-feature",
+  "$schema": "../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "ui-feature/src",
+  "projectType": "library",
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/ui-feature",
+        "main": "ui-feature/src/index.ts",
+        "tsConfig": "ui-feature/tsconfig.lib.json",
+        "assets": ["ui-feature/*.md"]
+      }
+    }
+  },
+  "tags": []
+}

@@ -1,0 +1,19 @@
+{
+  "name": "ui-shared",
+  "$schema": "../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "ui-shared/src",
+  "projectType": "library",
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/ui-shared",
+        "main": "ui-shared/src/index.ts",
+        "tsConfig": "ui-shared/tsconfig.lib.json",
+        "assets": ["ui-shared/*.md"]
+      }
+    }
+  },
+  "tags": []
+}

@@ -1,0 +1,19 @@
+{
+  "name": "ui-app",
+  "$schema": "../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "ui-app/src",
+  "projectType": "library",
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/ui-app",
+        "main": "ui-app/src/index.ts",
+        "tsConfig": "ui-app/tsconfig.lib.json",
+        "assets": ["ui-app/*.md"]
+      }
+    }
+  },
+  "tags": []
+}
